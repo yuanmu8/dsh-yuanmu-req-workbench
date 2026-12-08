@@ -1,0 +1,14 @@
+- insert:
+    - id: req-workbench-skills
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: req-workbench
+        includeDefaultRoots: false
+        watch: true
+        customSkillDirs:
+          - 'F:/python/需求/.zcode/skills'
+          - 'F:/python/dsh/req-workbench/skills'
+    - id: req-workbench-ui
+      name: '@local/req-workbench'
+      config:
+        workbenchRoot: 'F:/python/需求'
