@@ -6,9 +6,9 @@
         includeDefaultRoots: false
         watch: true
         customSkillDirs:
-          - 'F:/python/需求/.zcode/skills'
-          - 'F:/python/dsh/req-workbench/skills'
+          - '<你的工作台根目录>/.zcode/skills'
+          - '<本插件目录>/skills'
     - id: req-workbench-ui
       name: '@local/req-workbench'
       config:
-        workbenchRoot: 'F:/python/需求'
+        workbenchRoot: '<你的工作台根目录>'

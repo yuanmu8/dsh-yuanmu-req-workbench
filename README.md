@@ -47,7 +47,7 @@ git clone https://github.com/yuanmu8/dsh-yuanmu-req-workbench.git
     - id: req-workbench-ui
       name: '@local/req-workbench'
       config:
-        workbenchRoot: '<你的工作台根目录>'   # 默认示例：F:/python/需求
+        workbenchRoot: '<你的工作台根目录>'
 ```
 
 工作台根目录结构（插件按此读写，首次使用让 AI 会话按 `req-workbench` 技能初始化即可）：

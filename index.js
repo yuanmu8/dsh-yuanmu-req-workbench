@@ -12,7 +12,7 @@ import { assistantPrompts, validatePlan, extractJson, callModel, gateFor, taskPr
  *  actions: ledger/idea writes, document reads/saves, and "run" = open/resume a Harness
  *  session in the workbench root and send it a fully-described stage task. */
 
-const DEFAULT_ROOT = 'F:/python/需求';
+const DEFAULT_ROOT = './需求工作台';
 const MAX_BODY_BYTES = 64 * 1024;
 
 /* ---------- HTTP plumbing ---------- */
